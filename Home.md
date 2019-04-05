@@ -6,6 +6,11 @@ C# Application From Start to Finish: Tournament Tracker
 VOD:  
 https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsFcCi&index=1
 
+# Overview
+Lesson 1 - Initial Planning  
+Lesson 2 - Overview Planning  
+Lesson 3 - Data Design  
+
 # Lessons
 
 ## Lesson 1 - Initial Planning
@@ -92,3 +97,20 @@ Their model is the NCAA Basketball tournament bracket for March Madness.
     - The tournament tracker should be able to handle the addition of other members.
       - All members should be treated as equals in that they all get tournament emails.
         - Teams should also be able to name their team.
+
+### Big Picture Design
+**Structure:** Windows Forms application and Class Library  
+**Data:** SQL and/or Text File  
+**Users:** One at a time on one application  
+  
+**Key Concepts**
+  - Email
+  - SQL
+  - Custom Events
+  - Error Handling
+  - Interfaces
+  - Random Ordering
+  - Texting
+
+## Lesson 3 - Data Design
+
