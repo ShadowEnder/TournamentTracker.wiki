@@ -11,6 +11,7 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 [Lesson 2 - Overview Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-2---overview-planning)  
 [Lesson 3 - Data Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-3---data-design)  
 [Lesson 4 - User Interface Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-4---user-interface-design)  
+[Lesson 5 - Logic Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-5---logic-planning)
 
 # Lessons
 
@@ -169,3 +170,4 @@ Create Prize
 Tournament Dashboard
 ![Tournament Dashboard](https://i.imgur.com/HKLaXed.png)
 
+## Lesson 5 - Logic Planning
