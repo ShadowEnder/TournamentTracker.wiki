@@ -151,3 +151,18 @@ Their model is the NCAA Basketball tournament bracket for March Madness.
 
 ## Lesson 4 - User Interface Design
 
+Tournament Viewer
+![Tournament Viewer](https://i.imgur.com/oDX2g2l.png)
+
+Create Tournament
+![Create Tournament](https://i.imgur.com/VgIpP2P.png)
+
+Create Team
+![Create Team](https://i.imgur.com/Q6De9af.png)
+
+Create Prize
+![Create Prize](https://i.imgur.com/gHx4tQN.png)
+
+Tournament Dashboard
+![Tournament Dashboard](https://i.imgur.com/HKLaXed.png)
+
