@@ -12,6 +12,7 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 [Lesson 3 - Data Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-3---data-design)  
 [Lesson 4 - User Interface Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-4---user-interface-design)  
 [Lesson 5 - Logic Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-5---logic-planning)
+[Lesson 6 - Class Library Creation](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-6---class-library-creation)
 
 # Lessons
 
@@ -171,3 +172,109 @@ Tournament Dashboard
 ![Tournament Dashboard](https://i.imgur.com/HKLaXed.png)
 
 ## Lesson 5 - Logic Planning
+
+Create Tournament
+![Create Tournament](https://i.imgur.com/VgIpP2P.png)
+
+create new (link)
+ - Creates a new team
+ - Opens a new form
+ - When finished, closes form, and new data is on create tournament form
+ - Probably a good place to have an interface
+
+Add Team (button)
+ - Looks in Select Team Box and add to tournamentPlayersListBox
+ - Remove from dropdown list it pulled it from
+ - Refresh dropdown and listbox
+
+Create Prize (button)
+ - works like create new
+ - open form
+ - wait till prize is created
+ - put in prizesListBox
+
+Delete Selected (button)
+ - delete item selected in listbox to its left
+ - for teams, the team will go back into the Select Team dropdown box
+
+Create Tournament (button)
+ - Validate information
+   - Have Tournament Name
+   - Make sure Entry Fee isn't a negative number
+   - Make sure have at least 2 teams
+   - Create Schedule
+     - Number of teams (ex: have 10 teams, then make a tournament of 16 teams)
+       - Number of byes
+     - Randomize order for first round
+
+Create Team
+![Create Team](https://i.imgur.com/Q6De9af.png)
+
+Add Member (button)
+ - Take existing Team Member from dropdown list and add to tournamentPlayersListBox on right
+   - Remove member from dropdown list and refresh both lists
+
+Create Member (button)
+ - Take 4 fields, make new Team Member, and add to tournamentPlayersListBox
+   - Clear out 4 fields
+
+Create Team (button)
+ - Validate Team and create them
+ - Send info back to the caller
+
+Missing Delete Player button (Delete Selected).
+
+Create Prize
+![Create Prize](https://i.imgur.com/gHx4tQN.png)
+
+Create Prize (button)
+ - Validate info and send info back to calling form and close form.
+
+Tournament Dashboard
+![Tournament Dashboard](https://i.imgur.com/HKLaXed.png)
+
+Has list of existing tournaments.  
+If select a tournament and click Load Tournament (button), is going to load selected Tournament in Tournament Viewer.
+
+Create Tournament (button)
+ - Opens Create Tournament form.
+ - Capture created tournament and load into dropdown.
+
+Tournament Viewer
+![Tournament Viewer](https://i.imgur.com/oDX2g2l.png)
+
+Tournament: `<name>` will be updated when form is loaded.
+
+Round (dropdown)
+ - Will figure out how many rounds are in a rounds object.
+ - If a tournament has 4 rounds -> Round 1, 2, 3, and 4.
+ - Has to know which round to go to.
+ - Will change what the matchupListBox shows.
+
+Unplayed Only (checkbox)
+ - Checked by default.
+ - If checked, will filter matchupListBox further by if a game is played or not (not just round #).
+
+Scores
+ - Display, update, and change scores.
+ - Depends on what's selected in matchupListBox
+   - Update Team Names
+   - If have scores, put scores in score boxes
+
+Score (button)
+ - Change that matchup's scores.
+ - The matchup is over, this is who won.
+ - Last unplayed game in the round, triggers next round.
+   - email, end of tournament, assignment of prizes, results, etc.
+ - Can we mark played games with a new score?
+   - Yes, as long as still in current round.
+
+### Other Pieces
+- Data Access
+- Data Storage
+- How deal with 2 different data sources?
+- How email out information?
+  - What triggers that?
+- What triggers knowing who plays the next matchup?
+
+## Lesson 6 - Class Library Creation
