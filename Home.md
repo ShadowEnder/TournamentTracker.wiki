@@ -151,6 +151,9 @@ Their model is the NCAA Basketball tournament bracket for March Madness.
 
 ## Lesson 4 - User Interface Design
 
+Album:  
+https://imgur.com/a/TYJneFU
+
 Tournament Viewer
 ![Tournament Viewer](https://i.imgur.com/oDX2g2l.png)
 
