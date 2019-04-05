@@ -13,6 +13,18 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 [Lesson 4 - User Interface Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-4---user-interface-design)  
 [Lesson 5 - Logic Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-5---logic-planning)  
 [Lesson 6 - Class Library Creation](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-6---class-library-creation)  
+[Lesson 7 - Form Building](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-7---form-building)  
+
+# Visual Studio Shortcuts:
+prop + tab + tab
+ - tab to got to next property
+ - enter to got to end of line
+
+///
+ - xml comment
+
+cw + tab + tab
+ - Console.WriteLine()
 
 # Lessons
 
@@ -278,3 +290,150 @@ Score (button)
 - What triggers knowing who plays the next matchup?
 
 ## Lesson 6 - Class Library Creation
+
+TrackerLibrary  
+**Solution:** Tournament Tracker
+
+**Shortcuts:**  
+prop + tab + tab
+ - tab to got to next property
+ - enter to got to end of line
+
+///
+ - xml comment
+
+cw + tab + tab
+ - Console.WriteLine()
+
+### Code
+Team Model.cs
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TrackerLibrary
+{
+    public class TeamModel
+    {
+        public List<PersonModel> TeamMembers { get; set; } = new List<PersonModel>();
+        public string TeamName { get; set; }
+    }
+}
+```
+
+Person Model.cs
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TrackerLibrary
+{
+    public class PersonModel
+    {
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public string EmailAddress { get; set; }
+        public string CellphoneNumber { get; set; }
+    }
+}
+```
+
+TournamentModel.cs
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TrackerLibrary
+{
+    public class TournamentModel
+    {
+        public string TournamentName { get; set; }
+        public decimal EntryFee { get; set; }
+        public List<TeamModel> EnteredTeams { get; set; } = new List<TeamModel>();
+        public List<PrizeModel> Prizes { get; set; } = new List<PrizeModel>();
+        public List<List<MatchupModel>> Rounds { get; set; } = new List<List<MatchupModel>>();
+    }
+}
+```
+
+PrizeModel.cs
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TrackerLibrary
+{
+    public class PrizeModel
+    {
+        public int PlaceNumber { get; set; }
+        public string PlaceName { get; set; }
+        public decimal PrizeAmount { get; set; }
+        public double PrizePercentage { get; set; }
+    }
+}
+```
+
+MatchupModel.cs
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TrackerLibrary
+{
+    public class MatchupModel
+    {
+        public List<MatchupEntryModel> matchupEntries { get; set; } = new List<MatchupEntryModel>();
+        public TeamModel Winner { get; set; }
+        public int MatchupRound { get; set; }
+    }
+}
+```
+
+MatchupEntryModel.cs
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace TrackerLibrary
+{
+    public class MatchupEntryModel
+    {
+        /// <summary>
+        /// Represents one team in the matchup.
+        /// </summary>
+        public TeamModel TeamCompeting { get; set; }
+
+        /// <summary>
+        /// Represents the score for this particular team.
+        /// </summary>
+        public double Score { get; set; }
+
+        /// <summary>
+        /// Represents the matchup that this team came 
+        /// from as the winner.
+        /// </summary>
+        public MatchupModel ParentMatchup { get; set; }
+    }
+}
+```
+
+## Lesson 7 - Form Building
+
