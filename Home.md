@@ -10,6 +10,7 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 Lesson 1 - Initial Planning  
 Lesson 2 - Overview Planning  
 Lesson 3 - Data Design  
+Lesson 4 - User Interface Design  
 
 # Lessons
 
@@ -113,4 +114,40 @@ Their model is the NCAA Basketball tournament bracket for March Madness.
   - Texting
 
 ## Lesson 3 - Data Design
+
+### Mapping the Data
+**Team**
+ - TeamMembers (`List<Person>`)
+ - TeamName (string)
+
+**Person**
+ - FirstName (string)
+ - LastName (string)
+ - EmailAddress (string)
+ - CellphoneNumber (string)
+
+**Tournament**
+ - TournamentName (string)
+ - EntryFee (decimal)
+ - EnteredTeams (`List<Team>`)
+ - Prizes (`List<Prize>`)
+ - Rounds (`List<List<Matchup>>`)
+
+**Prize**
+ - PlaceNumber (int)
+ - PlaceName (string)
+ - PrizeAmount (decimal)
+ - PrizePercentage (double)
+
+**Matchup**
+ - Entries (`List<MatchupEntry>`)
+ - Winner (Team)
+ - MatchupRound (int)
+
+**Matchup Entry**
+ - TeamCompeting (Team)
+ - Score (double)
+ - ParentMatchup (Matchup)
+
+## Lesson 4 - User Interface Design
 
