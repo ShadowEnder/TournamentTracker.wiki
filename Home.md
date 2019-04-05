@@ -8,9 +8,9 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 
 # Overview
 [Lesson 1 - Initial Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-1---initial-planning)  
-[Lesson 2 - Overview Planning]()  
-[Lesson 3 - Data Design]()  
-[Lesson 4 - User Interface Design]()  
+[Lesson 2 - Overview Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-2---overview-planning)  
+[Lesson 3 - Data Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-3---data-design)  
+[Lesson 4 - User Interface Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-4---user-interface-design)  
 
 # Lessons
 
