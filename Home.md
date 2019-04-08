@@ -437,3 +437,8 @@ namespace TrackerLibrary
 
 ## Lesson 7 - Form Building
 
+Created Icon in Syncfusion Metro Studio.
+Size: 16 x 16
+Padding: 0
+Export: TournamentViewer.ico
+
