@@ -14,6 +14,7 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 [Lesson 5 - Logic Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-5---logic-planning)  
 [Lesson 6 - Class Library Creation](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-6---class-library-creation)  
 [Lesson 7 - Form Building](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-7---form-building)  
+[Lesson 8 - SQL Database Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-8---sql-database-design)
 
 # Visual Studio Shortcuts:
 prop + tab + tab
@@ -444,5 +445,19 @@ Padding: 0 (Important!)
 Export: TournamentViewer.ico  
 
 TournamentViewerForm.cs
+![Tournament Viewer Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Tournament%20Viewer%20Form.png)
 
 CreateTournamentForm.cs
+![Create Tournament Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Create%20Tournament%20Form.png)
+
+CreateTeamForm.cs
+![Create Team Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Create%20Team%20Form.png)
+
+CreatePrizeForm.cs
+![Create Prize Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Create%20Prize%20Form.png)
+
+TournamentDashboard.cs
+![Tournament Dashboard Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Tournament%20Dashboard%20Form.png)
+
+## Lesson 8 - SQL Database Design
+
