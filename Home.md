@@ -172,21 +172,21 @@ Tournament Viewer
 ![Tournament Viewer](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/TournamentViewer.png)
 
 Create Tournament
-![Create Tournament](https://i.imgur.com/VgIpP2P.png)
+![Create Tournament](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/CreateTournament.png)
 
 Create Team
-![Create Team](https://i.imgur.com/Q6De9af.png)
+![Create Team](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/CreateTeam.png)
 
 Create Prize
-![Create Prize](https://i.imgur.com/gHx4tQN.png)
+![Create Prize](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/CreatePrize.png)
 
 Tournament Dashboard
-![Tournament Dashboard](https://i.imgur.com/HKLaXed.png)
+![Tournament Dashboard](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/TournamentDashboard.png)
 
 ## Lesson 5 - Logic Planning
 
 Create Tournament
-![Create Tournament](https://i.imgur.com/VgIpP2P.png)
+![Create Tournament](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/CreateTournament.png)
 
 create new (link)
  - Creates a new team
@@ -220,7 +220,7 @@ Create Tournament (button)
      - Randomize order for first round
 
 Create Team
-![Create Team](https://i.imgur.com/Q6De9af.png)
+![Create Team](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/CreateTeam.png)
 
 Add Member (button)
  - Take existing Team Member from dropdown list and add to tournamentPlayersListBox on right
@@ -237,13 +237,13 @@ Create Team (button)
 Missing Delete Player button (Delete Selected).
 
 Create Prize
-![Create Prize](https://i.imgur.com/gHx4tQN.png)
+![Create Prize](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/CreatePrize.png)
 
 Create Prize (button)
  - Validate info and send info back to calling form and close form.
 
 Tournament Dashboard
-![Tournament Dashboard](https://i.imgur.com/HKLaXed.png)
+![Tournament Dashboard](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/TournamentDashboard.png)
 
 Has list of existing tournaments.  
 If select a tournament and click Load Tournament (button), is going to load selected Tournament in Tournament Viewer.
@@ -253,7 +253,7 @@ Create Tournament (button)
  - Capture created tournament and load into dropdown.
 
 Tournament Viewer
-![Tournament Viewer](https://i.imgur.com/oDX2g2l.png)
+![Tournament Viewer](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/TournamentViewer.png)
 
 Tournament: `<name>` will be updated when form is loaded.
 
