@@ -453,7 +453,8 @@ CreateTournamentForm.cs
 CreateTeamForm.cs
 ![Create Team Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Create%20Team%20Form.png)
 
-CreatePrizeForm.cs  
+CreatePrizeForm.cs
+
 ![Create Prize Form](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/7%20-%20Form%20Building/Create%20Prize%20Form.png)
 
 TournamentDashboard.cs
