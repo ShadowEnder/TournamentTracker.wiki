@@ -169,7 +169,7 @@ Album:
 https://imgur.com/a/TYJneFU
 
 Tournament Viewer
-![Tournament Viewer](https://i.imgur.com/oDX2g2l.png)
+![Tournament Viewer](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/TournamentViewer.png)
 
 Create Tournament
 ![Create Tournament](https://i.imgur.com/VgIpP2P.png)
