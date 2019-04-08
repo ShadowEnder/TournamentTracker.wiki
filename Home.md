@@ -167,6 +167,7 @@ Their model is the NCAA Basketball tournament bracket for March Madness.
 
 Album:  
 https://imgur.com/a/TYJneFU
+https://github.com/ShadowEnder/TournamentTracker/tree/master/wiki%20images/4%20-%20User%20Interface%20Design
 
 Tournament Viewer
 ![Tournament Viewer](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/4%20-%20User%20Interface%20Design/TournamentViewer.png)
