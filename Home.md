@@ -442,3 +442,6 @@ Size: 16 x 16
 Padding: 0 (Important!)  
 Export: TournamentViewer.ico  
 
+TournamentViewerForm.cs
+
+CreateTournamentForm.cs
