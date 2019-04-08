@@ -461,3 +461,6 @@ TournamentDashboard.cs
 
 ## Lesson 8 - SQL Database Design
 
+Database Diagram
+[Database Diagram](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Database%20Diagram.png)
+
