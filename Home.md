@@ -464,3 +464,9 @@ TournamentDashboard.cs
 Database Diagram
 ![Database Diagram](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Database%20Diagram.png)
 
+Microsoft SQL Server Management Studio (SSMS)  
+Version: 18.0 (RC1) (17.9.1 would not install on Windows 10 with Visual Studio 2017, believe it needs Visual Studio 2015)
+Link: https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017#ssms-180-rc1
+Docs: https://docs.microsoft.com/en-us/sql/ssms/sql-server-management-studio-ssms?view=sql-server-2017
+
+
