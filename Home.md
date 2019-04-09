@@ -680,23 +680,163 @@ Call by:
 exec dbo.spPrizes_GetByTournament '5'
 ```
 
+dbo.spMatchups_GetByTournament  
+Just a note, initial stored procedure:  
+```sql
+
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE PROCEDURE dbo.spMatchups_GetByTournament
+	@TournamentId int
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	select mu.*
+	from matchups mu
+	where mu.TournamentId = @TournamentId
+	order by mu.MatchupRound
+END
+GO
+```
+After above script is executed, if you modify the stored procedure you'll see:  
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spMatchups_GetByTournament]    Script Date: 4/9/2019 12:42:59 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+ALTER PROCEDURE [dbo].[spMatchups_GetByTournament]
+	@TournamentId int
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	select mu.*
+	from matchups mu
+	where mu.TournamentId = @TournamentId
+	order by mu.MatchupRound
+END
+```
+Rest of scripts will show the final script (ALTER not CREATE), so keep that in mind.
+
 dbo.spMatchupEntries_GetByMatchup
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spMatchupEntries_GetByMatchup]    Script Date: 4/9/2019 1:03:20 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
 
+ALTER PROCEDURE [dbo].[spMatchupEntries_GetByMatchup]
+	@MatchupId int
+AS
+BEGIN
+	SET NOCOUNT ON;
 
-dbo.spMatchups_GetByTournament
-
+	select mue.*
+	from MatchupEntries mue
+	inner join dbo.MatchupEntries mu on mue.MatchupId = mu.id
+	where mu.id = @MatchupId
+END
+```
 
 dbo.spPeople_GetAll
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spPeople_GetAll]    Script Date: 4/9/2019 12:50:03 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
 
+ALTER PROCEDURE [dbo].[spPeople_GetAll]
+
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	select ppl.*
+	from People ppl
+	order by LastName
+END
+```
 
 dbo.spTeam_GetByTournament
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spTeam_GetByTournament]    Script Date: 4/9/2019 1:08:25 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
 
+ALTER PROCEDURE [dbo].[spTeam_GetByTournament]
+	@TournamentId int
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	select te.*
+	from TournamentEntries te
+	inner join dbo.Tournaments t on te.TournamentId = t.id
+	where t.id = @TournamentId
+END
+```
 
 dbo.spTeamMembers_GetByTeam
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spTeamMembers_GetByTeam]    Script Date: 4/9/2019 12:59:46 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
 
+ALTER PROCEDURE [dbo].[spTeamMembers_GetByTeam] 
+	@TeamId int
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+    select tm.*
+	from TeamMembers tm
+	inner join dbo.Teams t on tm.TeamId = t.id
+	where t.id = @TeamId
+END
+```
 
 dbo.spTournaments_GetAll
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spTournaments_GetAll]    Script Date: 4/9/2019 12:53:08 AM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
 
+ALTER PROCEDURE [dbo].[spTournaments_GetAll]
+
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+    select t.*
+	from Tournaments t
+END
+```
 
 dbo.spTestPerson_GetByLastName (example procedure)
 ```sql
