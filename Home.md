@@ -567,6 +567,23 @@ id - MatchupId
 Matchups - MatchupEntries  
 id - ParentMatchupId
 
+### Video Mistake
+There was apparently a mistake in the video and Database Diagram.  
+
+Matchups should have another field: Tournament Id  
+TournamentId is gotten from the Tournaments table.  
+
+Relationship  
+**Primary key - Foreign key**  
+Tournamnets - Matchups  
+id - TournamentId
+
+Matchups new Table  
+![Matchups new Table](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Matchups%20new%20table.png)
+
+Updated Relationships Diagram
+![Updated Relationships Diagram](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Database%20Diagram%20Relationships%20Updated.png)
+
 ### Other Info
 Email Address - Max length 2000 characters but nearly no one has so limit to 200 characters, nvarchar(200)  
 Phone Number - 20 characters, allow null  
