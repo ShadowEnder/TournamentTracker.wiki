@@ -622,3 +622,78 @@ from TestPerson
 where LastName = 'Corey'
 order by FirstName
 ```
+
+### Stored Procedures
+CTRL+SHIFT+R -> Refreshes Editor (so new procedures, tables, etc. are not underlined in red)
+
+NOTE: Whatever you have highlighted is what get executed, unless nothing is highlighted, in which case everything is run.
+
+dbo.spPrizes_GetByTournament
+```sql
+USE [Tournaments]
+GO
+/****** Object:  StoredProcedure [dbo].[spPrizes_GetByTournament]    Script Date: 4/8/2019 11:43:14 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+-- Gets all the prizes for a given tournament
+ALTER PROCEDURE [dbo].[spPrizes_GetByTournament] -- CREATE PROCEDURE (on first run). Method
+	-- Add the parameters for the stored procedure here
+	@TournamentId int -- Parameter name & Parameter type
+AS
+BEGIN -- Everything for stored procedure between BEGIN and END
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON; -- doesn't send how many rows back to caller
+
+	select p.* -- select all from dbo.Prizes table (renamed to p)
+	from dbo.Prizes p -- Give me all info from Prizes table, dbo.Prizes table renamed to p
+	inner join dbo.TournamentPrizes t on p.id = t.PrizeId -- inner join connects two different tables, connects based on Prize tables id equal (=) to TournamentPrizes id (renamed to t, so t.PrizeId)
+	where t.TournamentId = @TournamentId; -- where TournamentPrizes.TournamentId equals (=) @TournamentId (@TournamentId is the id you enter into parameter when you call method)
+END
+```
+Call by:
+```sql
+exec dbo.spPrizes_GetByTournament '5'
+```
+
+dbo.spMatchupEntries_GetByMatchup
+
+
+dbo.spMatchups_GetByTournament
+
+
+dbo.spPeople_GetAll
+
+
+dbo.spTeam_GetByTournament
+
+
+dbo.spTeamMembers_GetByTeam
+
+
+dbo.spTournaments_GetAll
+
+
+dbo.spTestPerson_GetByLastName (example procedure)
+```sql
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE PROCEDURE dbo.spTestPerson_GetByLastName
+	@LastName nvarchar(100)
+AS
+BEGIN
+	SET NOCOUNT ON;
+
+	select *
+	from dbo.TestPerson
+	where LastName = @LastName;
+END
+```
+```sql
+exec dbo.spTestPerson_GetByLastName 'Smith'
+```
