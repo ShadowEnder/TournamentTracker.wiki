@@ -17,8 +17,8 @@ https://www.youtube.com/watch?v=Sggdhot-MoM
 [Lesson 5 - Logic Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-5---logic-planning)  
 [Lesson 6 - Class Library Creation](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-6---class-library-creation)  
 [Lesson 7 - Form Building](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-7---form-building)  
-[Lesson 8 - SQL Database Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-8---sql-database-design)
-[Lesson 9 - Prize Form Wire Up](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-9---prize-form-wire-up)
+[Lesson 8 - SQL Database Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-8---sql-database-design)  
+[Lesson 9 - Prize Form Wire Up](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-9---prize-form-wire-up)  
 
 # Visual Studio Shortcuts:
 prop + tab + tab
