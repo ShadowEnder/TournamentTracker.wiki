@@ -570,6 +570,11 @@ id - ParentMatchupId
 ### Video Mistake
 There was apparently a mistake in the video and Database Diagram.  
 
+Can edit the table without having to delete and recreate it by following directions here:  
+https://stackoverflow.com/questions/9870968/cant-change-table-design-in-sql-server-2008  
+
+Make sure to re-enable it after you finish updating the table.
+
 Matchups should have another field: Tournament Id  
 TournamentId is gotten from the Tournaments table.  
 
