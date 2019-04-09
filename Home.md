@@ -6,6 +6,9 @@ C# Application From Start to Finish: Tournament Tracker
 VOD:  
 https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsFcCi&index=1
 
+Stored Procedures (Some might find useful for Lesson 8):  
+https://www.youtube.com/watch?v=Sggdhot-MoM
+
 # Overview
 [Lesson 1 - Initial Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-1---initial-planning)  
 [Lesson 2 - Overview Planning](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-2---overview-planning)  
@@ -15,6 +18,7 @@ https://www.youtube.com/watch?v=HalXZUHfKLA&list=PLLWMQd6PeGY3t63w-8MMIjIyYS7MsF
 [Lesson 6 - Class Library Creation](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-6---class-library-creation)  
 [Lesson 7 - Form Building](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-7---form-building)  
 [Lesson 8 - SQL Database Design](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-8---sql-database-design)
+[Lesson 9 - Prize Form Wire Up](https://github.com/ShadowEnder/TournamentTracker/wiki#lesson-9---prize-form-wire-up)
 
 # Visual Studio Shortcuts:
 prop + tab + tab
@@ -859,3 +863,6 @@ END
 ```sql
 exec dbo.spTestPerson_GetByLastName 'Smith'
 ```
+
+## Lesson 9 - Prize Form Wire Up
+
