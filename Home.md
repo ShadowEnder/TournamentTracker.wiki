@@ -504,7 +504,36 @@ PlaceName - nvarchar(50) - []
 PrizeAmount - money - []
 PrizePercentage - float - []
 
-### Relationship
+### Tables and Fields
+Prizes  
+![Prizes](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Prizes%20table.png)
+
+Tournament Prizes  
+![Tournament Prizes](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/TournamentPrizes%20table.png)
+
+Tournaments  
+![Tournaments](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Tournaments%20table.png)
+
+TournamentEntries  
+![TournamentEntries](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/TournamentEntries%20table.png)
+
+Teams  
+![Teams](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Teams%20table.png)
+
+TeamMembers  
+![TeamMembers](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/TeamMembers%20table.png)
+
+People  
+![People](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/People%20table.png)
+
+Matchups  
+![Matchups](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Matchups%20table.png)
+
+MatchupEntries  
+![MatchupEntries](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/MatchupEntries%20table.png)
+
+### Relationships
+![Database Table Relationships](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Database%20Diagram%20Relationships.png)
 ### Primary key table - Foreign key table 
 Prizes - TournamentPrizes  
 id - PrizeId
