@@ -471,7 +471,8 @@ https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-
 Docs: https://docs.microsoft.com/en-us/sql/ssms/sql-server-management-studio-ssms?view=sql-server-2017
 
 SQL Server 2017 - Developer Edition  
-Link: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
+Link: https://www.microsoft.com/en-us/sql-server/sql-server-downloads  
+Setup: Basic
 
 In SSMS Connect to: localhost  
 Databases folder -> right-click -> New Database  
