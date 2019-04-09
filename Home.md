@@ -470,4 +470,97 @@ Link:
 https://docs.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-2017#ssms-180-rc1  
 Docs: https://docs.microsoft.com/en-us/sql/ssms/sql-server-management-studio-ssms?view=sql-server-2017
 
+SQL Server 2017 - Developer Edition  
+Link: https://www.microsoft.com/en-us/sql-server/sql-server-downloads
 
+In SSMS Connect to: localhost  
+Databases folder -> right-click -> New Database  
+Database Name: Tournaments  
+
+A DBA (Database Administrator) would normally put Data file on one drive and the Log file on another drive.  
+
+OR
+
+Click New Query (button)
+
+```sql
+create database Tournaments;
+
+```
+Click Execute (button)
+
+Right-click Tables folder -> New Table  
+### Column Name - Data Type - Allow Nulls
+id - int - [] - Primary key  
+-> Column Properties -> Identity Speculation -> (Is Identity) -> Yes, -> Identity Increment -> 1, -> Identity Seed -> 1
+ 
+PlaceNumber - int - []
+PlaceName - nvarchar(50) - []  
+-> nvarchar = n (stores unicode characters), var (variable length, can hold any number of characters up to the max number of characters), char (character), 50 (max number of characters it can hold, max of ~4000)  
+-> varchar stores ASCII characters
+-> unicode takes up twice the space but allows for other languages' characters
+-> nvarchar(MAX) is stored differently. For when user is typing a book or other types of data. Ex: storing JSON string.
+
+PrizeAmount - money - []
+PrizePercentage - float - []
+
+### Relationship
+### Primary key table - Foreign key table 
+Prizes - TournamentPrizes  
+id - PrizeId
+
+### Other Info
+Email Address - Max length 2000 characters but nearly no one has so limit to 200 characters, nvarchar(200)  
+Phone Number - 20 characters, allow null  
+Create Data - datetime2(7) - Column Properties -> Default Value or Binding -> getdate() - gets the system date and time, or -> getutcdate() - gets date time with modification of 0, so it's the same time no matter where in the world, won't have to worry about timezones.  
+
+date is just the date and time
+datetime is the old standard for storing date and time
+datetime2 is the new standard
+
+Select top 1000 rows from TestPerson table.
+```sql
+select top 1000 *
+from TestPerson
+where LastName = 'Corey'
+```
+
+Select top 1000 rows from TestPerson table where their last name is Corey.  
+(Not case sensitive, ex: could search for 'corey' and would get same results.)
+```sql
+select top 1000 *
+from TestPerson
+where LastName = 'Corey'
+```
+
+Select top 1000 rows from TestPerson table where their last name starts with Cor followed by any other characters.
+```sql
+select top 1000 *
+from TestPerson
+where LastName like 'Cor%'
+```
+
+Select top 1000 rows from TestPerson table and order them by their first name.  
+Two dashes, -- , makes the line a comment.
+```sql
+select top 1000 *
+from TestPerson
+--where LastName = 'Corey'
+order by FirstName
+```
+
+Selects only the first name and last name columns where last name is Corey and orders by their first name.
+```sql
+select FirstName, LastName
+from TestPerson
+where LastName = 'Corey'
+order by FirstName
+```
+
+Selects only the first name and last name columns, renaming the columns displayed from FirstName to First Name and LastName to Surnname, where last name is Corey and orders by their first name.
+```sql
+select FirstName as 'First Name', LastName as 'Surname'
+from TestPerson
+where LastName = 'Corey'
+order by FirstName
+```
