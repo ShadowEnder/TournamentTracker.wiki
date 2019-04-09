@@ -538,6 +538,33 @@ MatchupEntries
 Prizes - TournamentPrizes  
 id - PrizeId
 
+Tournaments - TournamentPrizes  
+id - TournamentId  
+
+Tournaments - TournamentEntries  
+id - TournamentId
+
+Teams - TournamentEntries  
+id - TeamId
+
+Teams - TeamMembers  
+id - TeamId
+
+People - TeamMembers  
+id - PersonId
+
+Teams - Matchups  
+id - WinnerId
+
+Teams - MatchupEntries  
+id - TeamCompetingId
+
+Matchups - MatchupEntries  
+id - MatchupId
+
+Matchups - MatchupEntries  
+id - ParentMatchupId
+
 ### Other Info
 Email Address - Max length 2000 characters but nearly no one has so limit to 200 characters, nvarchar(200)  
 Phone Number - 20 characters, allow null  
