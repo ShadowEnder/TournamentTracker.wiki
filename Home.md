@@ -534,7 +534,8 @@ MatchupEntries
 
 ### Relationships
 ![Database Table Relationships](https://raw.githubusercontent.com/ShadowEnder/TournamentTracker/master/wiki%20images/8%20-%20SQL%20Database%20Design/Database%20Diagram%20Relationships.png)
-### Primary key table - Foreign key table 
+### Primary key table - Foreign key table
+### field - field
 Prizes - TournamentPrizes  
 id - PrizeId
 
